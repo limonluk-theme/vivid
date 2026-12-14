@@ -1,0 +1,120 @@
+colors:
+  # Limonluk ($id), adapted from the Rosé Pine theme that ships with vivid.
+  # https://limonluk.com
+
+  base: "$base"
+  surface: "$surface"
+  overlay: "$overlay"
+  muted: "$muted"
+  subtle: "$subtle"
+  text: "$text"
+  red: "$red"
+  yellow: "$yellow"
+  green: "$green"
+  cyan: "$cyan"
+  blue: "$blue"
+  magenta: "$magenta"
+  brightRed: "$brightRed"
+  brightBlue: "$brightBlue"
+
+core:
+  normal_text: {}
+  regular_file: {}
+  reset_to_normal: {}
+
+  directory:
+    foreground: blue
+    font-style: bold
+
+  symlink:
+    foreground: cyan
+
+  multi_hard_link: {}
+
+  fifo:
+    foreground: base
+    background: yellow
+
+  socket:
+    foreground: base
+    background: magenta
+
+  door:
+    foreground: base
+    background: magenta
+
+  block_device:
+    foreground: yellow
+    background: surface
+
+  character_device:
+    foreground: yellow
+    background: surface
+
+  broken_symlink:
+    foreground: base
+    background: red
+
+  missing_symlink_target:
+    foreground: base
+    background: red
+
+  setuid: {}
+
+  setgid: {}
+
+  file_with_capability: {}
+
+  sticky_other_writable: {}
+
+  other_writable: {}
+
+  sticky: {}
+
+  executable_file:
+    foreground: green
+    font-style: bold
+
+text:
+  special:
+    foreground: base
+    background: yellow
+
+  todo:
+    font-style: bold
+
+  licenses:
+    foreground: muted
+
+  configuration:
+    foreground: yellow
+
+  other:
+    foreground: yellow
+
+markup:
+  foreground: yellow
+
+programming:
+  source:
+    foreground: brightBlue
+
+  tooling:
+    foreground: cyan
+
+media:
+  foreground: magenta
+
+office:
+  foreground: brightRed
+
+archives:
+  foreground: red
+  font-style: underline
+
+executable:
+  foreground: green
+  font-style: bold
+
+unimportant:
+  foreground: muted
